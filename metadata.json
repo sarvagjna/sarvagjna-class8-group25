@@ -1,0 +1,6 @@
+{
+  "name": "Urban Heat Island Mitigation Simulator",
+  "description": "Interactive 3D city simulator to explore how urban areas trap heat and test cooling interventions including trees, parks, green roofs, reflective roofs, water bodies, and cool pavements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
